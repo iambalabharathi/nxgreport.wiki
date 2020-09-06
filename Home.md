@@ -1,4 +1,4 @@
-## **Welcome to the NxgReport** 💎 [![Gem Version](https://badge.fury.io/rb/nxgreport.svg)](https://badge.fury.io/rb/nxgreport)
+## **Welcome to the NxgReport Wiki Page** 💎 [![Gem Version](https://badge.fury.io/rb/nxgreport.svg)](https://badge.fury.io/rb/nxgreport)
 
 A simple light weighted gem to generate a beautiful emailable test report.
 
