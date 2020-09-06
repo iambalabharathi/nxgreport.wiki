@@ -1,3 +1,5 @@
+# **Next Gen Report** [![Gem Version](https://badge.fury.io/rb/nxgreport.svg)](https://badge.fury.io/rb/nxgreport)
+
 A simple light weighted gem to generate a beautiful emailable test report.
 
 ## **Installation**
