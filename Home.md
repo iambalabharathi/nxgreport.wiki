@@ -13,3 +13,9 @@ A simple light weighted gem to generate a beautiful emailable test report.
     $NxgReport.setup(location: "Absolute file path", title: "My Report")
     $NxgReport.log_test(feature_name:"Feature Name", test_status:"Pass/Fail")
     $NxgReport.build()
+
+## **Light Mode**
+![Light Mode](https://github.com/balabharathijayaraman/nxgreport/blob/master/demo/light.png)
+
+## **Dark Mode**
+![Dark Mode](https://github.com/balabharathijayaraman/nxgreport/blob/master/demo/dark.png)
