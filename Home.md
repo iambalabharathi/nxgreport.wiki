@@ -59,9 +59,9 @@ end
 
 ## **Demo**
 
-![Light Mode](./demo/light.png)
+![Light Mode](https://github.com/balabharathijayaraman/nxgreport/blob/master/demo/light.png)
 
-![Dark Mode](./demo/dark.png)
+![Dark Mode](https://github.com/balabharathijayaraman/nxgreport/blob/master/demo/dark.png)
 
 ## **Parameters Explaination**
 
