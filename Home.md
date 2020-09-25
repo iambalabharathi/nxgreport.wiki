@@ -57,12 +57,6 @@ at_exit do
 end
 ```
 
-## **Demo**
-
-![Light Mode](https://github.com/balabharathijayaraman/nxgreport/blob/master/demo/light.png)
-
-![Dark Mode](https://github.com/balabharathijayaraman/nxgreport/blob/master/demo/dark.png)
-
 ## **Parameters Explaination**
 
 ```
