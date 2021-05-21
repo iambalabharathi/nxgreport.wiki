@@ -1,5 +1,5 @@
 <h1 align="center">
-    <img src="https://github.com/balabharathijayaraman/nxgreport/blob/master/demo/Nxg.gif" alt="Markdownify" width="200">
+    <img src="https://github.com/balabharathijayaraman/nxgreport/blob/master/docs/Nxg.gif" alt="Markdownify" width="200">
     <br> Next Gen Report 💎 <br>
 </h1>
 
